@@ -1,0 +1,24 @@
+0	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/	saved -> game/index.html (6885 bytes)
+1	GET	200	https://www.googletagmanager.com/gtag/js?id=G-PXHK7Q7G3Z	saved -> (analytics script, not included) (480103 bytes)
+2	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.js	saved -> game/index.js (452317 bytes)
+3	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.wasm	saved -> game/index.wasm (49282035 bytes)
+4	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.pck	saved -> game/index.pck (30830032 bytes)
+5	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.icon.png	saved -> game/index.icon.png (5578 bytes)
+6	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.worker.js	saved -> game/index.worker.js (5793 bytes)
+7	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.worker.js	duplicate of game/index.worker.js
+8	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.worker.js	duplicate of game/index.worker.js
+9	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.worker.js	duplicate of game/index.worker.js
+10	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.worker.js	duplicate of game/index.worker.js
+11	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.worker.js	duplicate of game/index.worker.js
+12	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.worker.js	duplicate of game/index.worker.js
+13	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.worker.js	duplicate of game/index.worker.js
+14	POST	204	https://www.google-analytics.com/g/collect?v=2&tid=G-PXHK7Q7G3Z&gtm=45je6c91v9236533832za208zd9236533832xf1&_p=1797113468953&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=116021204.1797113456&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=1920x1200&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.108%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.108&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~124706729~124706737~125030194&sid=1797113456&sct=1&seg=1&dl=https%3A%2F%2Ftruffled.lol%2Ff%2FWxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg%2F&dt=Nodebuster&en=page_view&_ee=1&tfd=5197	skipped
+15	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.js	duplicate of game/index.js
+16	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.js	duplicate of game/index.js
+17	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.js	duplicate of game/index.js
+18	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.js	duplicate of game/index.js
+19	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.js	duplicate of game/index.js
+20	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.js	duplicate of game/index.js
+21	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.js	duplicate of game/index.js
+22	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.js	duplicate of game/index.js
+23	GET	200	https://truffled.lol/f/WxUUCwMfSgobFhAEEx8RAQZdHAgCCR1KHAYYCg/index.audio.worklet.js	saved -> game/index.audio.worklet.js (7199 bytes)
